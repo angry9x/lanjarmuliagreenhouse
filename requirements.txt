@@ -1,0 +1,10 @@
+Flask
+PyMySQL
+mysql-connector-python
+bcrypt
+python-dotenv
+Werkzeug
+Flask-Session
+pandas
+openpyxl
+python
